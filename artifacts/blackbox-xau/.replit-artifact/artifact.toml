@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "BLACKBOX.XAU"
+description = "Offline simulated XAUUSD trading-bot and risk-guardrail lab for education, hackathon demos and screen recording. Runs entirely in the browser."
+version = "1.0.0"
+id = "artifacts/blackbox-xau"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18233
+
+[services.development]
+run = "pnpm --filter @workspace/blackbox-xau run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/blackbox-xau", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/blackbox-xau/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18233"
+BASE_PATH = "/"
