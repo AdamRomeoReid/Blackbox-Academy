@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "RZRVEkNFHTsPlqONQeB8m"
+uri = "file://generated-artifacts/blackbox-xau-reel.mp4"
+type = "video"
+title = "BLACKBOX.XAU demo reel"
+description = "21-second vertical 1080x1920 silent MP4 of the simulator: entry, anti-loop blocks, news spike, emergency stop."
+logical_id = "57fb20ed-c461-4e33-a214-9ea3a5ed13e7"
+content_hash = "sha256:59e7d968261fda56c261a5b93cb6033520ec8d55b44f3d8f30ee7cd8602f6365"
+size = 2046614
+mtime_ms = 1798041950135
+storage_uri = "gcs://replit-rams-assets-riker/rams/assets/repl:0ce90cce-4205-4233-9ac6-65eb144d8c30/57fb20ed-c461-4e33-a214-9ea3a5ed13e7/5792dca2-8b3e-4305-a407-8736414904a1"
+storage_version_token = "1798041959861112"
+content_type = "video/mp4"
